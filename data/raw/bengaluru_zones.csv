@@ -1,0 +1,16 @@
+zone,lat,lon,income_percentile,poverty_percentile,transit_access_score,base_demand_index,borough
+Indiranagar,12.9784,77.6408,0.90,0.12,0.86,1.25,East
+Whitefield,12.9698,77.7500,0.88,0.14,0.62,1.30,East
+Koramangala,12.9352,77.6245,0.85,0.16,0.84,1.28,South
+HSR Layout,12.9116,77.6474,0.82,0.17,0.72,1.20,South
+Electronic City,12.8399,77.6770,0.70,0.22,0.56,1.10,South
+Jayanagar,12.9250,77.5938,0.78,0.19,0.75,1.08,South
+Rajajinagar,12.9916,77.5532,0.76,0.21,0.79,1.03,West
+Malleshwaram,13.0035,77.5713,0.80,0.18,0.82,1.06,North
+Yeshwanthpur,13.0285,77.5400,0.68,0.25,0.74,1.01,North
+Marathahalli,12.9591,77.6974,0.66,0.24,0.64,1.18,East
+Hebbal,13.0358,77.5970,0.72,0.23,0.70,1.11,North
+BTM Layout,12.9166,77.6101,0.63,0.27,0.69,1.15,South
+Banashankari,12.9255,77.5468,0.58,0.29,0.71,0.98,South
+KR Puram,13.0077,77.6957,0.52,0.34,0.61,1.02,East
+Yelahanka,13.1005,77.5963,0.54,0.33,0.55,0.95,North
